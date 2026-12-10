@@ -316,3 +316,30 @@ footer {
         flex-direction: column;
     }
 }
+
+/* CORREÇÃO DEFINITIVA DAS IMAGENS DOS PROJETOS */
+
+.project-image {
+    height: auto;
+    min-height: 220px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f8f6;
+    overflow: visible;
+}
+
+.project-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+}
+
+.project-card:hover .project-image img {
+    transform: none;
+}
